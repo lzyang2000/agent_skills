@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Strobe Figures"
+  short_description: "Segment video subjects into clean strobe figures"
+  default_prompt: "Use $make-strobe-figures to turn selected video frames into a clean strobe composite and transparent cutouts."
